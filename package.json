@@ -1,0 +1,9 @@
+{
+  "name": "transmetro",
+  "version": "1.0.0",
+  "scripts": {
+    "server": "cd server && node index.js",
+    "client": "cd client && npm run dev",
+    "dev": "start /B npm run server && npm run client"
+  }
+}
